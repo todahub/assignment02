@@ -1,0 +1,22 @@
+body {
+    margin: 0 auto; 
+    width: 50%;
+    
+}
+
+input{
+    width: 200px;
+}
+
+.result{
+    color: white;
+}
+
+.is-worng{
+    background-color: red;
+}
+
+.is-correct{
+    background-color: green;
+}
+

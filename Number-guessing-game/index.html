@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8"/>
+        <link rel="stylesheet" href="style.css"/>
+        <script type="module" src="main.js"></script>
+    </head>
+    <body>
+        <h1>数字当てゲーム</h1>
+
+        <p>1から100までの乱数を選びました。10回以内でその数字を当てられるか試してみてください。あなたの予想が高すぎたか低すぎたかは、後ほどお知らせします。</p>
+
+        <label for="guessField">推測を入力してください：</label>
+        <input type="number" min="1" max="100" id="guessField"/>
+
+        <button class="submit">推測を送信</button>
+
+        <p class="lastGuess"></p>
+        <p class="result"></p>
+        <p class="lastResult"></p>
+
+        <button class="continue" hidden>新しいゲーム</button>
+    </body>
+</html>
